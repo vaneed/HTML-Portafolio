@@ -1,0 +1,157 @@
+header{
+    text-align: center;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+body{
+    text-align: center;
+}
+#presentacion{
+    h2{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#contenedor-img{
+    display: flex;
+    background-color: pink;
+    justify-content: right;
+}
+#img-sobremi{
+    border-radius: 50%;
+    border-style: outset;
+    margin: 40px;
+}
+#proyectos{
+h2{
+    background-color: black;
+    color: white;
+}
+    border-style: groove;
+    width: auto;
+    margin: 40px 40px auto auto;
+    padding: 25px;
+    box-shadow: 0px 2px 8px;
+    font-size: 30px;
+    
+}
+
+.proyectos-hechos{
+    text-align: center;
+    border-style: groove;
+    width: 55%;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px;
+    margin: 0 auto;
+}
+
+section{
+    border-style: groove;
+    box-shadow: 0px 2px 8px;
+}
+
+#sobre-mi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+    font-size: 30px;
+}
+
+#trayectoria{
+    text-align: center  ;
+    font-size: 30px;
+h2{
+    background-color: black;
+    color: white;
+}
+}
+
+img:hover{
+    border-color: pink;
+}
+
+nav{
+    background-color: #1e1b1b;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 5%;
+    padding: 20px;
+}
+
+ul a{
+    text-decoration: none;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 20px;
+}
+
+ul a:hover{
+    background-color: aliceblue;
+    color: #1e1b1b;
+    padding: 20px;
+    
+}
+#habilidades{
+    h2{
+        background-color: black;
+        color: white;
+    }
+    table {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    th{
+        font-size: 40px;
+    }
+    td{
+        font-size: 30px;
+    }
+}
+#conocimientos{
+    h2{
+        background-color: black;
+        color: white;
+    }
+    font-size: 30px;
+}
+#contacto{
+    h2{
+        background-color: black;
+        color: white;
+    }
+    font-size: 30px;
+}
+#habilidades table{
+    background-color: pink;
+}
+#collage{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px;
+    margin: 0 30%;
+}
+#collage img {
+    margin: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#img1 {
+    grid-column: span 2;
+    grid-row: span 2;
+    margin: auto;
+    width: auto;
+}
+#collage img:hover {
+    transform: scale(1.2);
+}
